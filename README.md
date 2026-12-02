@@ -4,16 +4,18 @@
 
 # Cutest Kitten Picture Showdown
 
-A tiny ginger kitten curled asleep in a warm sunbeam on a windowsill, with
-a small red yarn ball beside it — drawn entirely in code with the Python
-standard library (no images, no network, no PIL). Entry for the
+A sleepy little ginger kitten, curled up tight in a patch of afternoon
+sun on a windowsill — tail wrapped around itself, paws tucked in, a red
+ball of yarn waiting nearby for when it wakes up. Every pixel is drawn
+by `main.py` using only the Python standard library; there are no image
+files, no network calls, and no dependencies to install. Entry for the
 [make.fun bounty](https://make.fun/bounty/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115).
 
-## Run it
+## How to run
 
 ```sh
 python3 main.py
 ```
 
-It writes a 1024×1024 PNG to `$OUTPUT_DIR/entry.png` (`/output/entry.png`
-by default), deterministically — the same bytes on every run.
+That writes a 1024×1024 PNG to `$OUTPUT_DIR/entry.png` (`/output/entry.png`
+by default). Run it twice and the two files are byte-for-byte identical.
